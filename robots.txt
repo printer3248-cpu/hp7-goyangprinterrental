@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://goyangprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:56be7f09c2622acd27a323775ded83e9a610e063f559096894d4e65535b8a8c9:eTPF54DGjhfRYhIYZmI2MQ==
